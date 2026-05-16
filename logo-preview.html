@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>PURA GINGA — Logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #0D0D0D;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  gap: 48px;
+  font-family: 'Oswald', sans-serif;
+}
+.row { display: flex; gap: 32px; align-items: flex-start; }
+.card { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.box {
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+.verde { background: #004225; }
+.preto { background: #080808; border: 1px solid rgba(245,240,232,.08); }
+.creme { background: #F5F0E8; }
+.label {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,.3);
+}
+.tag {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #E8A000;
+  margin-bottom: 4px;
+}
+hr { border: none; border-top: 1px solid rgba(245,240,232,.07); width: 100%; }
+</style>
+</head>
+<body>
+
+<!-- OPÇÃO 1: WORDMARK PURO -->
+<div class="card">
+  <p class="tag">Opção 1 — Wordmark (recomendado)</p>
+  <div class="row">
+    <!-- Verde -->
+    <div class="card">
+      <div class="box verde">
+        <div style="line-height:1;text-align:left;">
+          <div style="font-weight:300;font-size:88px;letter-spacing:-.01em;color:#F5F0E8;">PURA</div>
+          <div style="font-weight:700;font-size:108px;letter-spacing:-.03em;color:#E8A000;margin-top:-8px;">GINGA</div>
+        </div>
+      </div>
+      <p class="label">Verde / principal</p>
+    </div>
+    <!-- Preto -->
+    <div class="card">
+      <div class="box preto">
+        <div style="line-height:1;text-align:left;">
+          <div style="font-weight:300;font-size:88px;letter-spacing:-.01em;color:#F5F0E8;">PURA</div>
+          <div style="font-weight:700;font-size:108px;letter-spacing:-.03em;color:#E8A000;margin-top:-8px;">GINGA</div>
+        </div>
+      </div>
+      <p class="label">Preto</p>
+    </div>
+    <!-- Creme -->
+    <div class="card">
+      <div class="box creme">
+        <div style="line-height:1;text-align:left;">
+          <div style="font-weight:300;font-size:88px;letter-spacing:-.01em;color:#004225;">PURA</div>
+          <div style="font-weight:700;font-size:108px;letter-spacing:-.03em;color:#004225;margin-top:-8px;">GINGA</div>
+        </div>
+      </div>
+      <p class="label">Fundo claro</p>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<!-- OPÇÃO 2: SÍMBOLO + WORDMARK -->
+<div class="card">
+  <p class="tag">Opção 2 — Símbolo + Wordmark</p>
+  <div class="row">
+    <!-- Horizontal verde -->
+    <div class="card">
+      <div class="box verde">
+        <div style="display:flex;align-items:center;gap:24px;">
+          <svg viewBox="0 0 210 265" width="88" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="126" cy="26" r="20" fill="#E8A000"/>
+            <path d="M 118 44 C 100 52 86 74 90 104 C 90 120 94 134 100 144 C 108 152 120 154 126 152 C 140 150 154 138 154 118 C 156 98 154 72 146 54 C 140 46 128 42 118 44 Z" fill="#E8A000"/>
+            <line x1="104" y1="68" x2="24" y2="14" stroke="#E8A000" stroke-width="22" stroke-linecap="round"/>
+            <line x1="150" y1="74" x2="200" y2="112" stroke="#E8A000" stroke-width="20" stroke-linecap="round"/>
+            <path d="M 96 148 Q 72 198 48 250" stroke="#E8A000" stroke-width="32" fill="none" stroke-linecap="round"/>
+            <path d="M 118 148 Q 152 194 184 232" stroke="#E8A000" stroke-width="30" fill="none" stroke-linecap="round"/>
+            <circle cx="192" cy="242" r="13" stroke="#E8A000" stroke-width="3.5" fill="none" opacity=".65"/>
+          </svg>
+          <div style="border-left:1px solid rgba(245,240,232,.15);padding-left:20px;line-height:1;">
+            <div style="font-weight:300;font-size:38px;color:#F5F0E8;letter-spacing:-.01em;">PURA</div>
+            <div style="font-weight:700;font-size:46px;color:#E8A000;letter-spacing:-.03em;margin-top:-3px;">GINGA</div>
+          </div>
+        </div>
+      </div>
+      <p class="label">Horizontal / verde</p>
+    </div>
+    <!-- Horizontal preto -->
+    <div class="card">
+      <div class="box preto">
+        <div style="display:flex;align-items:center;gap:24px;">
+          <svg viewBox="0 0 210 265" width="88" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="126" cy="26" r="20" fill="#E8A000"/>
+            <path d="M 118 44 C 100 52 86 74 90 104 C 90 120 94 134 100 144 C 108 152 120 154 126 152 C 140 150 154 138 154 118 C 156 98 154 72 146 54 C 140 46 128 42 118 44 Z" fill="#E8A000"/>
+            <line x1="104" y1="68" x2="24" y2="14" stroke="#E8A000" stroke-width="22" stroke-linecap="round"/>
+            <line x1="150" y1="74" x2="200" y2="112" stroke="#E8A000" stroke-width="20" stroke-linecap="round"/>
+            <path d="M 96 148 Q 72 198 48 250" stroke="#E8A000" stroke-width="32" fill="none" stroke-linecap="round"/>
+            <path d="M 118 148 Q 152 194 184 232" stroke="#E8A000" stroke-width="30" fill="none" stroke-linecap="round"/>
+            <circle cx="192" cy="242" r="13" stroke="#E8A000" stroke-width="3.5" fill="none" opacity=".65"/>
+          </svg>
+          <div style="border-left:1px solid rgba(245,240,232,.12);padding-left:20px;line-height:1;">
+            <div style="font-weight:300;font-size:38px;color:#F5F0E8;letter-spacing:-.01em;">PURA</div>
+            <div style="font-weight:700;font-size:46px;color:#E8A000;letter-spacing:-.03em;margin-top:-3px;">GINGA</div>
+          </div>
+        </div>
+      </div>
+      <p class="label">Horizontal / preto</p>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<!-- OPÇÃO 3: SÍMBOLO SOLO GRANDE -->
+<div class="card">
+  <p class="tag">Símbolo isolado — tamanhos</p>
+  <div class="row" style="align-items:center;">
+    <!-- Grande verde -->
+    <div class="card">
+      <div class="box verde" style="padding:32px;">
+        <svg viewBox="0 0 210 265" width="160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="126" cy="26" r="20" fill="#E8A000"/>
+          <path d="M 118 44 C 100 52 86 74 90 104 C 90 120 94 134 100 144 C 108 152 120 154 126 152 C 140 150 154 138 154 118 C 156 98 154 72 146 54 C 140 46 128 42 118 44 Z" fill="#E8A000"/>
+          <line x1="104" y1="68" x2="24" y2="14" stroke="#E8A000" stroke-width="22" stroke-linecap="round"/>
+          <line x1="150" y1="74" x2="200" y2="112" stroke="#E8A000" stroke-width="20" stroke-linecap="round"/>
+          <path d="M 96 148 Q 72 198 48 250" stroke="#E8A000" stroke-width="32" fill="none" stroke-linecap="round"/>
+          <path d="M 118 148 Q 152 194 184 232" stroke="#E8A000" stroke-width="30" fill="none" stroke-linecap="round"/>
+          <circle cx="192" cy="242" r="13" stroke="#E8A000" stroke-width="3.5" fill="none" opacity=".65"/>
+        </svg>
+      </div>
+      <p class="label">160px</p>
+    </div>
+    <!-- Médio preto -->
+    <div class="card">
+      <div class="box preto" style="padding:24px;">
+        <svg viewBox="0 0 210 265" width="80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="126" cy="26" r="20" fill="#E8A000"/>
+          <path d="M 118 44 C 100 52 86 74 90 104 C 90 120 94 134 100 144 C 108 152 120 154 126 152 C 140 150 154 138 154 118 C 156 98 154 72 146 54 C 140 46 128 42 118 44 Z" fill="#E8A000"/>
+          <line x1="104" y1="68" x2="24" y2="14" stroke="#E8A000" stroke-width="22" stroke-linecap="round"/>
+          <line x1="150" y1="74" x2="200" y2="112" stroke="#E8A000" stroke-width="20" stroke-linecap="round"/>
+          <path d="M 96 148 Q 72 198 48 250" stroke="#E8A000" stroke-width="32" fill="none" stroke-linecap="round"/>
+          <path d="M 118 148 Q 152 194 184 232" stroke="#E8A000" stroke-width="30" fill="none" stroke-linecap="round"/>
+          <circle cx="192" cy="242" r="13" stroke="#E8A000" stroke-width="3.5" fill="none" opacity=".65"/>
+        </svg>
+      </div>
+      <p class="label">80px</p>
+    </div>
+    <!-- Pequeno avatar -->
+    <div class="card">
+      <div class="box preto" style="padding:16px;">
+        <div style="width:40px;height:40px;background:#004225;border-radius:50%;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 210 265" width="26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="126" cy="26" r="20" fill="#E8A000"/>
+            <path d="M 118 44 C 100 52 86 74 90 104 C 90 120 94 134 100 144 C 108 152 120 154 126 152 C 140 150 154 138 154 118 C 156 98 154 72 146 54 C 140 46 128 42 118 44 Z" fill="#E8A000"/>
+            <line x1="104" y1="68" x2="24" y2="14" stroke="#E8A000" stroke-width="22" stroke-linecap="round"/>
+            <line x1="150" y1="74" x2="200" y2="112" stroke="#E8A000" stroke-width="20" stroke-linecap="round"/>
+            <path d="M 96 148 Q 72 198 48 250" stroke="#E8A000" stroke-width="32" fill="none" stroke-linecap="round"/>
+            <path d="M 118 148 Q 152 194 184 232" stroke="#E8A000" stroke-width="30" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <p class="label">Avatar 40px</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

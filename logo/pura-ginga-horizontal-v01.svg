@@ -1,0 +1,19 @@
+<svg viewBox="0 0 480 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;700&amp;display=swap');</style>
+  </defs>
+  <!-- B — Horizontal: creme + ouro sobre verde -->
+  <rect width="480" height="100" fill="#004225"/>
+  <text x="20" y="72"
+        font-family="'Oswald', sans-serif"
+        font-weight="300"
+        font-size="64"
+        letter-spacing="-1"
+        fill="#F5F0E8">PURA</text>
+  <text x="200" y="72"
+        font-family="'Oswald', sans-serif"
+        font-weight="700"
+        font-size="64"
+        letter-spacing="-2"
+        fill="#E8A000">GINGA</text>
+</svg>

@@ -1,0 +1,28 @@
+# Screenshots temporários
+*.png
+!logo/kit-preview.png
+
+# Arquivos de trabalho temporários
+logo-A.png
+logo-B.png
+logo-C.png
+logo-D.png
+logo-E.png
+logo-F.png
+logo-G.png
+logo-H.png
+refine-*.png
+*-screen.png
+*-browser.png
+*-zoom.png
+*-view.png
+resultado-final.png
+brandbook-updated.png
+capa-fix.png
+logo-final.png
+logo-edge.png
+s04-*.png
+simbolo-view.png
+
+# Claude settings locais
+.claude/
